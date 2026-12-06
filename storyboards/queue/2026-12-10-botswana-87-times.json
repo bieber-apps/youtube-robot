@@ -1,0 +1,165 @@
+{
+ "id": "botswana-87-times",
+ "channel": "data",
+ "title": "Botswana went from $89 to $7,778 per person",
+ "description": "At independence in 1966, Botswana was one of the poorest countries on Earth. Then came diamonds.\n\nData: World Bank, GDP per capita (current US$).\n\n#africa #botswana #diamonds #economy #shorts",
+ "tags": [
+  "africa",
+  "botswana",
+  "diamonds",
+  "economy",
+  "gdp per capita",
+  "world bank"
+ ],
+ "source": "World Bank, GDP per capita (current US$)",
+ "hot": {
+  "87": "gold",
+  "$89": "red",
+  "poorest": "red",
+  "diamonds": "teal",
+  "$7,778": "green",
+  "slipped": "red"
+ },
+ "sentences": [
+  "Botswana's output per person has grown 87 times since independence.",
+  "In 1966, Botswana became an independent country.",
+  "Back then, economic output per person was just $89 a year.",
+  "At the time, it was one of the poorest countries in the world.",
+  "Then, in 1967, diamonds were discovered.",
+  "And Botswana's economy took off, decade after decade.",
+  "By 1980, output per person had already passed $1,000 a year.",
+  "In 2025, it was $7,778 per person, in US dollars.",
+  "Today the World Bank counts Botswana as an upper middle income country.",
+  "But since its 2022 peak of $8,329, it has slipped a little.",
+  "So can Botswana find its next diamond?",
+  "Tell me in the comments."
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "from": 0,
+   "flag": "BW",
+   "color": "gold",
+   "arrow": "up",
+   "value": 87,
+   "suffix": "x",
+   "count_at": "0:grown",
+   "count_end": "0:independence",
+   "label": "BOTSWANA · OUTPUT PER PERSON",
+   "stamp": "SINCE 1966",
+   "stamp_at": "0:independence"
+  },
+  {
+   "type": "bigtext",
+   "from": 1,
+   "flag": "BW",
+   "color": "blue",
+   "lines": [
+    {
+     "text": "1966",
+     "at": "1:1966",
+     "color": "white",
+     "size": 160
+    },
+    {
+     "text": "$89 PER PERSON",
+     "at": "2:$89",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "from": 3,
+   "region": "africa",
+   "highlight": "BW",
+   "color": "teal",
+   "label": "BOTSWANA",
+   "highlight_at": "3:poorest",
+   "panel_at": "4:diamonds",
+   "panel_title": "1967",
+   "panel_sub": "diamonds discovered"
+  },
+  {
+   "type": "line",
+   "from": 5,
+   "title": "BOTSWANA",
+   "subtitle": "output per person, US dollars",
+   "prefix": "$",
+   "color": "green",
+   "color2": "red",
+   "points": [
+    [
+     1966,
+     89
+    ],
+    [
+     1980,
+     1132
+    ],
+    [
+     1990,
+     2903
+    ],
+    [
+     2000,
+     3451
+    ],
+    [
+     2011,
+     7287
+    ],
+    [
+     2022,
+     8329
+    ],
+    [
+     2025,
+     7778
+    ]
+   ],
+   "split_index": 5,
+   "split_at": "7:2025",
+   "badge": "x87"
+  },
+  {
+   "type": "bigtext",
+   "from": 8,
+   "color": "green",
+   "lines": [
+    {
+     "text": "UPPER MIDDLE",
+     "at": "8:upper",
+     "color": "green"
+    },
+    {
+     "text": "INCOME",
+     "at": "8:income",
+     "color": "green"
+    },
+    {
+     "text": "PEAK: $8,329 (2022)",
+     "at": "9:peak",
+     "color": "red",
+     "size": 70
+    }
+   ]
+  },
+  {
+   "type": "question",
+   "from": 10,
+   "title": "NEXT DIAMOND",
+   "bubble_at": "11:comments",
+   "flags": [
+    {
+     "flag": "BW",
+     "name": "Yes"
+    },
+    {
+     "flag": "BW",
+     "name": "No"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,181 @@
+{
+ "id": "morocco-tourism-record",
+ "channel": "data",
+ "title": "Africa's most visited country isn't Egypt anymore",
+ "description": "Morocco welcomed a record 19.8 million tourists in 2025. Egypt is catching up fast.\n\nData: Morocco Ministry of Tourism (2024: 17.4M, 2025: 19.8M); Egypt Ministry of Tourism and Antiquities (2025: about 19M, +21%).\n\n#africa #morocco #egypt #travel #shorts",
+ "tags": [
+  "africa",
+  "morocco",
+  "egypt",
+  "tourism",
+  "travel",
+  "world cup 2030"
+ ],
+ "source": "Morocco and Egypt tourism ministries",
+ "hot": {
+  "20": "gold",
+  "19.8": "gold",
+  "record": "gold",
+  "17.4": "teal",
+  "21%": "red",
+  "26": "green"
+ },
+ "sentences": [
+  "Morocco just welcomed almost 20 million tourists in one year.",
+  "In 2025, 19.8 million visitors arrived.",
+  "That's a new national record, and up 14% in one year.",
+  "Just one year earlier, in 2024, it was 17.4 million.",
+  "That year, Morocco passed Egypt to become Africa's most visited country.",
+  "But Egypt, its big rival for tourists, is not giving up.",
+  "In 2025, its visitors jumped 21%, to about 19 million.",
+  "So the gap is now less than one million.",
+  "Morocco's target for 2030 is 26 million tourists.",
+  "That's the same year Morocco co-hosts the football World Cup, with Spain and Portugal.",
+  "So who will be Africa's number one in 2030?",
+  "Tell me in the comments."
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "from": 0,
+   "flag": "MA",
+   "color": "gold",
+   "arrow": "up",
+   "value": 19.8,
+   "suffix": "M",
+   "decimals": 1,
+   "count_at": "0:welcomed",
+   "count_end": "0:tourists",
+   "label": "MOROCCO · TOURISTS IN 2025",
+   "stamp": "NEW RECORD",
+   "stamp_at": "0:one"
+  },
+  {
+   "type": "bigtext",
+   "from": 1,
+   "flag": "MA",
+   "color": "gold",
+   "lines": [
+    {
+     "text": "19.8 MILLION",
+     "at": "1:19.8",
+     "color": "gold",
+     "size": 130
+    },
+    {
+     "text": "NEW RECORD",
+     "at": "2:record",
+     "color": "white"
+    }
+   ]
+  },
+  {
+   "type": "bars",
+   "from": 3,
+   "year": "2024",
+   "subtitle": "Tourist arrivals, millions",
+   "suffix": "M",
+   "rows": [
+    {
+     "flag": "MA",
+     "name": "Morocco",
+     "value": 17.4,
+     "color": "gold"
+    },
+    {
+     "flag": "EG",
+     "name": "Egypt",
+     "value": 15.7,
+     "color": "teal"
+    }
+   ],
+   "crown_at": "4:most"
+  },
+  {
+   "type": "bars",
+   "from": 5,
+   "year": "2024",
+   "subtitle": "Tourist arrivals, millions",
+   "suffix": "M",
+   "rows": [
+    {
+     "flag": "MA",
+     "name": "Morocco",
+     "value": 17.4,
+     "color": "gold"
+    },
+    {
+     "flag": "EG",
+     "name": "Egypt",
+     "value": 15.7,
+     "color": "teal"
+    }
+   ],
+   "then": {
+    "at": "6:jumped",
+    "year": "2025",
+    "badge": "+21%",
+    "badge_row": "EG",
+    "rows": [
+     {
+      "flag": "MA",
+      "value": 19.8
+     },
+     {
+      "flag": "EG",
+      "value": 19.0
+     }
+    ]
+   }
+  },
+  {
+   "type": "bigtext",
+   "from": 7,
+   "color": "red",
+   "lines": [
+    {
+     "text": "THE GAP",
+     "at": "7:gap",
+     "color": "white"
+    },
+    {
+     "text": "< 1 MILLION",
+     "at": "7:less",
+     "color": "red",
+     "size": 130
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "from": 8,
+   "region": "africa",
+   "highlight": "MA",
+   "color": "green",
+   "label": "MOROCCO",
+   "highlight_at": "8:morocco's",
+   "panel_at": "8:target",
+   "panel_title": "2030 TARGET",
+   "panel_value": 26,
+   "panel_suffix": "M",
+   "panel_count_at": "8:26",
+   "panel_sub": "World Cup year"
+  },
+  {
+   "type": "question",
+   "from": 10,
+   "title": "#1 IN 2030",
+   "bubble_at": "11:comments",
+   "flags": [
+    {
+     "flag": "MA",
+     "name": "Morocco"
+    },
+    {
+     "flag": "EG",
+     "name": "Egypt"
+    }
+   ]
+  }
+ ]
+}

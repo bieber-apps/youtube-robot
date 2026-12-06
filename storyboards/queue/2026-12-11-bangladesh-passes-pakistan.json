@@ -1,0 +1,213 @@
+{
+ "id": "bangladesh-passes-pakistan",
+ "channel": "data",
+ "title": "Bangladesh overtook Pakistan, and kept going",
+ "description": "In 1990 Pakistan's output per person was higher. In 2016 Bangladesh passed it. Today the gap is 63%.\n\nData: World Bank, GDP per capita (current US$).\n\n#bangladesh #pakistan #asia #economy #shorts",
+ "tags": [
+  "bangladesh",
+  "pakistan",
+  "south asia",
+  "economy",
+  "gdp per capita",
+  "world bank"
+ ],
+ "source": "World Bank, GDP per capita (current US$)",
+ "hot": {
+  "63%": "green",
+  "2016": "gold",
+  "$1,649": "green",
+  "$2,597": "green",
+  "$1,596": "red"
+ },
+ "sentences": [
+  "Bangladesh now produces 63% more per person than Pakistan.",
+  "But back in 1990, it was the other way around.",
+  "Back then, Pakistan's economic output per person was $344 a year.",
+  "Bangladesh's was lower, at just $283.",
+  "For the next 25 years, Pakistan stayed ahead, every single year.",
+  "Then came 2016, and everything changed.",
+  "Bangladesh jumped to $1,649 per person, passing Pakistan's $1,425.",
+  "Its huge clothing export industry helped power the climb.",
+  "By 2025, Bangladesh reached $2,597 per person, about nine times its 1990 level.",
+  "Pakistan was at $1,596, so the order had flipped completely.",
+  "So will Pakistan catch up again by 2030, or will the gap keep growing?",
+  "Tell me in the comments."
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "from": 0,
+   "flags": [
+    "BD",
+    "PK"
+   ],
+   "color": "green",
+   "arrow": "up",
+   "value": 63,
+   "prefix": "+",
+   "suffix": "%",
+   "count_at": "0:produces",
+   "count_end": "0:pakistan",
+   "label": "BANGLADESH VS PAKISTAN · PER PERSON",
+   "stamp": "2025",
+   "stamp_at": "0:pakistan"
+  },
+  {
+   "type": "bars",
+   "from": 1,
+   "year": "1990",
+   "subtitle": "Output per person, US dollars",
+   "prefix": "$",
+   "rows": [
+    {
+     "flag": "PK",
+     "name": "Pakistan",
+     "value": 344,
+     "color": "teal"
+    },
+    {
+     "flag": "BD",
+     "name": "Bangladesh",
+     "value": 283,
+     "color": "green"
+    }
+   ],
+   "crown_at": "2:pakistan's"
+  },
+  {
+   "type": "bigtext",
+   "from": 4,
+   "color": "gold",
+   "lines": [
+    {
+     "text": "25 YEARS",
+     "at": "4:25",
+     "color": "white",
+     "size": 140
+    },
+    {
+     "text": "PAKISTAN AHEAD",
+     "at": "4:pakistan",
+     "color": "teal"
+    },
+    {
+     "text": "UNTIL 2016",
+     "at": "5:2016",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "type": "bars",
+   "from": 6,
+   "year": "2015",
+   "subtitle": "Output per person, US dollars",
+   "prefix": "$",
+   "rows": [
+    {
+     "flag": "PK",
+     "name": "Pakistan",
+     "value": 1380,
+     "color": "teal"
+    },
+    {
+     "flag": "BD",
+     "name": "Bangladesh",
+     "value": 1224,
+     "color": "green"
+    }
+   ],
+   "then": {
+    "at": "6:passing",
+    "year": "2016",
+    "badge": "OVERTAKE",
+    "badge_row": "BD",
+    "badge_color": "green",
+    "rows": [
+     {
+      "flag": "BD",
+      "value": 1649
+     },
+     {
+      "flag": "PK",
+      "value": 1425
+     }
+    ]
+   }
+  },
+  {
+   "type": "line",
+   "from": 7,
+   "title": "BANGLADESH",
+   "subtitle": "output per person, US dollars",
+   "prefix": "$",
+   "color": "green",
+   "points": [
+    [
+     1990,
+     283
+    ],
+    [
+     2000,
+     397
+    ],
+    [
+     2010,
+     757
+    ],
+    [
+     2016,
+     1649
+    ],
+    [
+     2022,
+     2716
+    ],
+    [
+     2025,
+     2597
+    ]
+   ],
+   "badge": "x9"
+  },
+  {
+   "type": "bars",
+   "from": 8,
+   "year": "2025",
+   "subtitle": "Output per person, US dollars",
+   "prefix": "$",
+   "rows": [
+    {
+     "flag": "BD",
+     "name": "Bangladesh",
+     "value": 2597,
+     "color": "green"
+    },
+    {
+     "flag": "PK",
+     "name": "Pakistan",
+     "value": 1596,
+     "color": "teal"
+    }
+   ],
+   "crown_at": "8:reached",
+   "glow_at": "8:$2,597"
+  },
+  {
+   "type": "question",
+   "from": 10,
+   "title": "CATCH UP BY 2030",
+   "bubble_at": "11:comments",
+   "flags": [
+    {
+     "flag": "PK",
+     "name": "Pakistan"
+    },
+    {
+     "flag": "BD",
+     "name": "Bangladesh"
+    }
+   ]
+  }
+ ]
+}

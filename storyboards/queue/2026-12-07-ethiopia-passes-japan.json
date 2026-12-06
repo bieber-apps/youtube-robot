@@ -1,0 +1,224 @@
+{
+ "id": "ethiopia-passes-japan",
+ "channel": "data",
+ "title": "Ethiopia now has more people than Japan",
+ "description": "In 1960 Japan had 4 times more people than Ethiopia. In 2022 the lines crossed. Here's how.\n\nData: World Bank, Population, total (World Development Indicators).\n\n#africa #ethiopia #japan #population #shorts",
+ "tags": [
+  "africa",
+  "ethiopia",
+  "japan",
+  "population",
+  "demographics",
+  "world bank"
+ ],
+ "source": "World Bank, Population, total (World Development Indicators)",
+ "hot": {
+  "more": "gold",
+  "shrink": "red",
+  "crossed": "gold",
+  "135": "green",
+  "123": "red",
+  "six": "gold"
+ },
+ "sentences": [
+  "Ethiopia now has more people than Japan.",
+  "In 1960, Japan had 93 million people.",
+  "Ethiopia had just 21 million, less than a quarter of that.",
+  "Then Ethiopia's population kept growing, year after year.",
+  "Japan's peaked around 2010, at 128 million, and then started to shrink.",
+  "In 2022, the two lines finally crossed.",
+  "By 2025, Ethiopia had 135 million people, and Japan had 123 million.",
+  "That's a gap of 12 million people, and it is still growing.",
+  "Since 1960, Ethiopia's population has grown more than six times.",
+  "Today it is the second most populous country in Africa, after Nigeria.",
+  "So will Ethiopia pass 200 million people by 2050?",
+  "Tell me in the comments."
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "from": 0,
+   "flags": [
+    "ET",
+    "JP"
+   ],
+   "color": "gold",
+   "arrow": "up",
+   "value": 135,
+   "suffix": "M",
+   "count_at": "0:ethiopia",
+   "count_end": "0:japan",
+   "label": "ETHIOPIA'S POPULATION",
+   "stamp": "MORE THAN JAPAN",
+   "stamp_at": "0:more"
+  },
+  {
+   "type": "bars",
+   "from": 1,
+   "year": "1960",
+   "subtitle": "Population",
+   "suffix": "M",
+   "rows": [
+    {
+     "flag": "JP",
+     "name": "Japan",
+     "value": 93,
+     "color": "#FF4D5E"
+    },
+    {
+     "flag": "ET",
+     "name": "Ethiopia",
+     "value": 21,
+     "color": "green"
+    }
+   ],
+   "crown_at": "1:japan"
+  },
+  {
+   "type": "line",
+   "from": 3,
+   "title": "ETHIOPIA'S POPULATION",
+   "subtitle": "millions of people",
+   "suffix": "M",
+   "color": "green",
+   "points": [
+    [
+     1960,
+     21.4
+    ],
+    [
+     1980,
+     34.4
+    ],
+    [
+     2000,
+     67.4
+    ],
+    [
+     2010,
+     90.5
+    ],
+    [
+     2020,
+     118.9
+    ],
+    [
+     2025,
+     135.5
+    ]
+   ]
+  },
+  {
+   "type": "line",
+   "from": 4,
+   "title": "JAPAN'S POPULATION",
+   "subtitle": "millions of people",
+   "suffix": "M",
+   "color": "blue",
+   "color2": "red",
+   "points": [
+    [
+     1960,
+     93.2
+    ],
+    [
+     1980,
+     116.8
+    ],
+    [
+     2000,
+     126.8
+    ],
+    [
+     2010,
+     128.1
+    ],
+    [
+     2020,
+     126.3
+    ],
+    [
+     2025,
+     123.4
+    ]
+   ],
+   "split_index": 3,
+   "split_at": "4:shrink",
+   "badge": "-4%"
+  },
+  {
+   "type": "bars",
+   "from": 5,
+   "year": "2020",
+   "subtitle": "Population",
+   "suffix": "M",
+   "rows": [
+    {
+     "flag": "JP",
+     "name": "Japan",
+     "value": 126,
+     "color": "#FF4D5E"
+    },
+    {
+     "flag": "ET",
+     "name": "Ethiopia",
+     "value": 119,
+     "color": "green"
+    }
+   ],
+   "then": {
+    "at": "6:by",
+    "year": "2025",
+    "badge": "+12M",
+    "badge_row": "ET",
+    "badge_color": "green",
+    "rows": [
+     {
+      "flag": "ET",
+      "value": 135
+     },
+     {
+      "flag": "JP",
+      "value": 123
+     }
+    ]
+   }
+  },
+  {
+   "type": "map",
+   "from": 8,
+   "region": "africa",
+   "highlight": "ET",
+   "color": "green",
+   "label": "ETHIOPIA",
+   "highlight_at": "8:since",
+   "panel_at": "8:six",
+   "panel_title": "SINCE 1960",
+   "panel_value": 6.3,
+   "panel_suffix": "x",
+   "decimals": 1,
+   "panel_count_at": "8:six",
+   "panel_sub": "21M → 135M people"
+  },
+  {
+   "type": "question",
+   "from": 10,
+   "title": "200M BY 2050",
+   "bubble_at": "11:comments",
+   "flags": [
+    {
+     "flag": "ET",
+     "name": "Ethiopia"
+    },
+    {
+     "flag": "NG",
+     "name": "Nigeria"
+    },
+    {
+     "flag": "JP",
+     "name": "Japan"
+    }
+   ]
+  }
+ ]
+}

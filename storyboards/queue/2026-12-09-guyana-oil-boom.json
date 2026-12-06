@@ -1,0 +1,185 @@
+{
+ "id": "guyana-oil-boom",
+ "channel": "data",
+ "title": "This economy grew 6 times bigger in 6 years",
+ "description": "Since oil started flowing at the end of 2019, Guyana has had some of the fastest growth on Earth.\n\nData: IMF, real GDP growth (Western Hemisphere Regional Economic Outlook); 2026 onward are IMF projections.\n\n#guyana #southamerica #economy #oil #shorts",
+ "tags": [
+  "guyana",
+  "south america",
+  "economy",
+  "oil",
+  "gdp growth",
+  "imf"
+ ],
+ "source": "IMF, real GDP growth (via FRED, series GUYNGDPRPCH)",
+ "hot": {
+  "six": "gold",
+  "43%": "green",
+  "63%": "green",
+  "44%": "green",
+  "6.5": "gold",
+  "22%": "green",
+  "2%": "red"
+ },
+ "sentences": [
+  "This economy grew more than six times bigger in six years.",
+  "It's Guyana, a small country on the north coast of South America.",
+  "Big offshore oil production started at the end of 2019.",
+  "In 2020, while most economies shrank, Guyana grew 43%.",
+  "In 2022, it grew 63%.",
+  "And in 2024, another 44%.",
+  "For most countries, a growth rate of 3% is a good year.",
+  "Add it all up, and Guyana's real economy in 2025 was about 6.5 times its 2019 size.",
+  "The IMF expects another 22% growth in 2026.",
+  "But it also expects the boom to slow down, to about 2% by 2030.",
+  "So is Guyana's boom built to last?",
+  "Tell me in the comments."
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "from": 0,
+   "flag": "GY",
+   "color": "gold",
+   "arrow": "up",
+   "value": 6.5,
+   "suffix": "x",
+   "decimals": 1,
+   "count_at": "0:grew",
+   "count_end": "0:years",
+   "label": "GUYANA'S ECONOMY",
+   "stamp": "IN 6 YEARS",
+   "stamp_at": "0:six"
+  },
+  {
+   "type": "map",
+   "from": 1,
+   "region": "south_america",
+   "highlight": "GY",
+   "color": "gold",
+   "label": "GUYANA",
+   "highlight_at": "1:guyana",
+   "panel_at": "2:oil",
+   "panel_title": "OIL STARTS",
+   "panel_sub": "end of 2019"
+  },
+  {
+   "type": "bars",
+   "from": 3,
+   "year": "GUYANA",
+   "subtitle": "Real economic growth, by year",
+   "suffix": "%",
+   "rows": [
+    {
+     "name": "2022",
+     "value": 63,
+     "color": "green"
+    },
+    {
+     "name": "2024",
+     "value": 44,
+     "color": "teal"
+    },
+    {
+     "name": "2020",
+     "value": 43,
+     "color": "lime"
+    }
+   ],
+   "glow_at": "4:63%"
+  },
+  {
+   "type": "bigtext",
+   "from": 6,
+   "color": "gold",
+   "lines": [
+    {
+     "text": "NORMAL YEAR",
+     "at": "6:most",
+     "color": "white"
+    },
+    {
+     "text": "+3%",
+     "at": "6:3%",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "type": "line",
+   "from": 7,
+   "title": "GUYANA'S REAL ECONOMY",
+   "subtitle": "size, 2019 = 100",
+   "color": "green",
+   "points": [
+    [
+     2019,
+     100
+    ],
+    [
+     2020,
+     143
+    ],
+    [
+     2021,
+     172
+    ],
+    [
+     2022,
+     281
+    ],
+    [
+     2023,
+     376
+    ],
+    [
+     2024,
+     541
+    ],
+    [
+     2025,
+     646
+    ]
+   ],
+   "badge": "x6.5"
+  },
+  {
+   "type": "bigtext",
+   "from": 8,
+   "color": "teal",
+   "lines": [
+    {
+     "text": "IMF FORECAST",
+     "at": "8:imf",
+     "color": "white"
+    },
+    {
+     "text": "2026: +22%",
+     "at": "8:22%",
+     "color": "green"
+    },
+    {
+     "text": "2030: +2%",
+     "at": "9:2%",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "type": "question",
+   "from": 10,
+   "title": "BUILT TO LAST",
+   "bubble_at": "11:comments",
+   "flags": [
+    {
+     "flag": "GY",
+     "name": "Yes"
+    },
+    {
+     "flag": "GY",
+     "name": "No"
+    }
+   ]
+  }
+ ]
+}

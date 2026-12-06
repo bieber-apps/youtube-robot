@@ -1,0 +1,166 @@
+{
+ "id": "ivory-coast-doubles",
+ "channel": "data",
+ "title": "Ivory Coast's economy more than doubled in 10 years",
+ "description": "From $46 billion in 2015 to almost $100 billion in 2025. Meet one of Africa's fastest risers.\n\nData: World Bank, GDP and GDP per capita (current US$).\n\n#africa #ivorycoast #cotedivoire #economy #shorts",
+ "tags": [
+  "africa",
+  "ivory coast",
+  "cote d'ivoire",
+  "economy",
+  "gdp",
+  "cocoa"
+ ],
+ "source": "World Bank, GDP and GDP per capita (current US$)",
+ "hot": {
+  "doubled": "green",
+  "$46": "teal",
+  "$100": "gold",
+  "118%": "green",
+  "cocoa": "orange",
+  "$3,050": "green"
+ },
+ "sentences": [
+  "Ivory Coast's economy more than doubled in just 10 years.",
+  "In 2015, the whole economy was worth $46 billion.",
+  "By 2025, it had reached almost $100 billion.",
+  "That's growth of 118%, measured in US dollars.",
+  "Ivory Coast is the world's biggest grower of cocoa.",
+  "So a lot of the world's chocolate starts here.",
+  "But cocoa is only part of the story.",
+  "Output per person rose from $1,815 in 2015 to $3,050 in 2025.",
+  "Even in 2020, when much of the world shrank, its economy still grew in dollar terms.",
+  "Now it's knocking on the door of $100 billion, a big milestone.",
+  "So will Ivory Coast pass $100 billion in 2026?",
+  "Tell me in the comments."
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "from": 0,
+   "flag": "CI",
+   "color": "green",
+   "arrow": "up",
+   "value": 118,
+   "prefix": "+",
+   "suffix": "%",
+   "count_at": "0:economy",
+   "count_end": "0:years",
+   "label": "IVORY COAST'S ECONOMY",
+   "stamp": "IN 10 YEARS",
+   "stamp_at": "0:10"
+  },
+  {
+   "type": "line",
+   "from": 1,
+   "title": "IVORY COAST'S ECONOMY",
+   "subtitle": "GDP, billions of US dollars",
+   "prefix": "$",
+   "suffix": "B",
+   "color": "green",
+   "points": [
+    [
+     2015,
+     45.8
+    ],
+    [
+     2017,
+     52.5
+    ],
+    [
+     2019,
+     60.4
+    ],
+    [
+     2020,
+     63.0
+    ],
+    [
+     2021,
+     72.8
+    ],
+    [
+     2023,
+     80.8
+    ],
+    [
+     2024,
+     87.1
+    ],
+    [
+     2025,
+     99.8
+    ]
+   ],
+   "badge": "+118%"
+  },
+  {
+   "type": "map",
+   "from": 4,
+   "region": "africa",
+   "highlight": "CI",
+   "color": "orange",
+   "label": "IVORY COAST",
+   "highlight_at": "4:ivory",
+   "crown_at": "4:biggest",
+   "panel_at": "4:cocoa",
+   "panel_title": "COCOA",
+   "panel_value": 1,
+   "panel_prefix": "#",
+   "panel_sub": "grower in the world",
+   "decimals": 0
+  },
+  {
+   "type": "bigtext",
+   "from": 6,
+   "flag": "CI",
+   "color": "green",
+   "lines": [
+    {
+     "text": "PER PERSON",
+     "at": "7:output",
+     "color": "white"
+    },
+    {
+     "text": "$1,815 → $3,050",
+     "at": "7:$3,050",
+     "color": "green"
+    }
+   ]
+  },
+  {
+   "type": "bigtext",
+   "from": 8,
+   "color": "gold",
+   "lines": [
+    {
+     "text": "2020: STILL GREW",
+     "at": "8:2020",
+     "color": "green"
+    },
+    {
+     "text": "NEXT: $100B",
+     "at": "9:$100",
+     "color": "gold",
+     "size": 130
+    }
+   ]
+  },
+  {
+   "type": "question",
+   "from": 10,
+   "title": "$100B IN 2026",
+   "bubble_at": "11:comments",
+   "flags": [
+    {
+     "flag": "CI",
+     "name": "Yes"
+    },
+    {
+     "flag": "CI",
+     "name": "No"
+    }
+   ]
+  }
+ ]
+}
