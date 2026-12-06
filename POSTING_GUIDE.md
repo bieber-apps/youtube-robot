@@ -12,6 +12,12 @@ Repo: `bieber-apps/youtube-robot`. Videos waiting to be posted live on the **`ou
    Fill the open slots in `config.json → schedule` (SA time, `timezone`) for the next 24 hours, per video type
    (`quiz`, `data`, `long`). Oldest id first; never two videos in the same slot. If a type has no video waiting, leave its slot empty.
    Look at `state/posted.json` for slots already used.
+2b. **Quality check before uploading (every video).** For each video you plan to post, make a contact sheet:
+   `ffmpeg -i <ID>.mp4 -vf "fps=1/4,scale=270:-1,tile=6x3" -frames:v 1 sheet_<ID>.jpg` (long videos also have `<ID>_sheet.jpg`)
+   and look at it with the Read tool. Also read the `.json` title/description. **Skip** (don't upload) a video that has:
+   black or empty frames, broken/garbled text, labels off-screen, a wrong-looking fact or number, a title that doesn't
+   match the video, or anything not family-friendly. Add a skipped id to `state/posted.json` as
+   `{"skipped": "<reason>"}` so it isn't tried again, and mention it in the report.
 3. In Claude in Chrome: open a new tab at `https://studio.youtube.com/channel/<CHANNEL_ID>` using `config.json → channel_ids`.
    Check the channel name shown in Studio matches `config.json → channels[<channel>]`. If it doesn't, stop and report.
 4. Click **Create → Upload videos**. Don't click the file picker. Load the video into the hidden file input with
@@ -32,3 +38,9 @@ Repo: `bieber-apps/youtube-robot`. Videos waiting to be posted live on the **`ou
 6. Add `"<ID>": {"channel": ..., "url": ..., "slot": "<YYYY-MM-DD HH:MM>", "uploaded": "<ISO time>"}` to `state/posted.json` on main, commit, `git pull --rebase`, push.
 7. If something fails twice, stop, append a short line to `state/poster_log.md` (time, id, what went wrong), push, and report it.
    Never post the same id twice: check YouTube Studio's content list for the same title before uploading if a previous run may have failed mid-way.
+8. **Daily report** (your final message, short and plain): what was scheduled (title, channel, time), anything skipped and why,
+   and robot health: with `gh api repos/bieber-apps/youtube-robot/actions/runs?per_page=10` check the latest
+   "Make videos" and "Make long 3D video" runs; if one failed or hasn't run in 26 hours, say so in one line
+   and re-run it once (`gh api -X POST repos/bieber-apps/youtube-robot/actions/workflows/<file>/dispatches -f ref=main`).
+   Also say how many videos are waiting in the outbox per type and how many stories are queued
+   (`storyboards/queue/`, `long/queue/`), and warn if any type will run out within 2 days.
