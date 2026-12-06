@@ -9,8 +9,8 @@ Repo: `bieber-apps/youtube-robot`. Videos waiting to be posted live on the **`ou
 0. If `config.json → posting_enabled` is `false`, do nothing and stop (the owner hasn't switched posting on yet).
 2. Pending = ids in the outbox whose id is not in `state/posted.json`. The poster runs **once a day (around midday)**
    and uses YouTube's own **Schedule** option, so videos go live at the best times even if the computer is off later.
-   Fill the open slots in `config.json → schedule` (SA time, `timezone`) for the next 24 hours: data = 1 per day
-   (Mon–Fri 17:30, Sat–Sun 13:00), quiz = 2 per day (17:00 and 00:30). Oldest id first; never two videos in the same slot.
+   Fill the open slots in `config.json → schedule` (SA time, `timezone`) for the next 24 hours, per video type
+   (`quiz`, `data`, `long`). Oldest id first; never two videos in the same slot. If a type has no video waiting, leave its slot empty.
    Look at `state/posted.json` for slots already used.
 3. In Claude in Chrome: open a new tab at `https://studio.youtube.com/channel/<CHANNEL_ID>` using `config.json → channel_ids`.
    Check the channel name shown in Studio matches `config.json → channels[<channel>]`. If it doesn't, stop and report.

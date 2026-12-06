@@ -1,1 +1,29 @@
-{}
+{
+ "map:MEDIUM": [
+  "gr"
+ ],
+ "cap:HARD": [
+  "co"
+ ],
+ "map:EXPERT": [
+  "mw"
+ ],
+ "cap:IMPOSSIBLE": [
+  "sr"
+ ],
+ "map:EASY": [
+  "jp"
+ ],
+ "cap:MEDIUM": [
+  "tr"
+ ],
+ "map:HARD": [
+  "pl"
+ ],
+ "cap:EXPERT": [
+  "ao"
+ ],
+ "map:IMPOSSIBLE": [
+  "tm"
+ ]
+}

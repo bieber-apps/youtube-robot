@@ -10,42 +10,54 @@
     "similarity": 0.75
   },
   "channels": {
-    "data": "Africa in Numbers",
-    "quiz": "Geo Quiz Rush"
+    "data": "Geo Quiz Rush",
+    "quiz": "Geo Quiz Rush",
+    "long": "History Cutaway"
   },
   "timezone": "Africa/Johannesburg",
   "schedule": {
-    "data": {
-      "per_day": 1,
-      "times": {
-        "mon-fri": [
-          "17:30"
-        ],
-        "sat-sun": [
-          "13:00"
-        ]
-      },
-      "why": "Africa audience; Shorts do best early evening on weekdays, midday-afternoon on weekends; post just before the peak"
-    },
     "quiz": {
       "per_day": 2,
       "times": {
         "every_day": [
-          "17:00",
-          "00:30"
+          "12:30",
+          "20:30"
         ]
       },
-      "why": "Global audience; 17:00 SA = Europe/Africa evening, 00:30 SA = US early evening (6:30 pm New York). Spaced far apart so they don't compete."
+      "why": "Geo Quiz Rush: lunchtime + evening, spaced apart"
+    },
+    "data": {
+      "per_day": 1,
+      "times": {
+        "every_day": [
+          "17:30"
+        ]
+      },
+      "why": "Geo Quiz Rush: early evening, just before the peak"
+    },
+    "long": {
+      "per_day": 1,
+      "times": {
+        "mon-fri": [
+          "18:30"
+        ],
+        "sat-sun": [
+          "14:00"
+        ]
+      },
+      "why": "History Cutaway: evening on weekdays, afternoon on weekends"
     }
   },
-  "posting_enabled": false,
+  "posting_enabled": true,
   "channel_ids": {
-    "data": "UClVWX6GoEj8BmJcTY_WEoxw",
-    "quiz": "UCP0L36vCW9XmZLNCmIfPKMA"
+    "data": "UCP0L36vCW9XmZLNCmIfPKMA",
+    "quiz": "UCP0L36vCW9XmZLNCmIfPKMA",
+    "long": "UClVWX6GoEj8BmJcTY_WEoxw"
   },
   "handles": {
-    "data": "@AfricaInNumbersTV",
-    "quiz": "@GeoQuizRush"
+    "data": "@GeoQuizRush",
+    "quiz": "@GeoQuizRush",
+    "long": "@TheHistoryCutaway"
   },
   "google_account": "hirenowdata@gmail.com (both channels; Quiz is a Brand Account)"
 }
