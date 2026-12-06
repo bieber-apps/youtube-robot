@@ -1,0 +1,333 @@
+[
+ {
+  "type": "pill",
+  "text": "85 YEARS AGO",
+  "from": "0:85",
+  "to": "0:battleship+0.8",
+  "color": "gold",
+  "y": 340,
+  "impact": false
+ },
+ {
+  "type": "label",
+  "anchor": "hull_mid",
+  "text": "HUNDREDS STILL INSIDE",
+  "from": "0:hundreds",
+  "to": "1",
+  "dx": 0,
+  "dy": -260,
+  "color": "red"
+ },
+ {
+  "type": "label",
+  "anchor": "ship_top",
+  "text": "USS OKLAHOMA",
+  "from": "1:uss",
+  "to": "2",
+  "dx": 0,
+  "dy": -160
+ },
+ {
+  "type": "card",
+  "lines": [
+   [
+    "DEC 7, 1941",
+    110,
+    "gold"
+   ],
+   [
+    "PEARL HARBOR",
+    70,
+    "white"
+   ]
+  ],
+  "from": "1:pearl",
+  "to": "2",
+  "y": 330
+ },
+ {
+  "type": "counter",
+  "from": "2:9",
+  "to": "3",
+  "start": 0,
+  "end": 9,
+  "format": "{:,.0f}",
+  "sub": "TORPEDOES",
+  "color": "red",
+  "count_to": "e2"
+ },
+ {
+  "type": "tint",
+  "from": "2:tore",
+  "to": "2:tore+0.5",
+  "color": "#FFB020",
+  "strength": 0.4
+ },
+ {
+  "type": "tint",
+  "from": "2:side",
+  "to": "2:side+0.5",
+  "color": "#FFB020",
+  "strength": 0.4
+ },
+ {
+  "type": "pill",
+  "text": "ROLLING OVER",
+  "from": "3:rolled",
+  "to": "3:masts",
+  "color": "red",
+  "y": 340,
+  "impact": false
+ },
+ {
+  "type": "label",
+  "anchor": "mast_mud",
+  "text": "MASTS IN THE MUD",
+  "from": "3:mud",
+  "to": "4",
+  "dx": -60,
+  "dy": -330,
+  "color": "gold"
+ },
+ {
+  "type": "night",
+  "from": "4",
+  "to": "6"
+ },
+ {
+  "type": "label",
+  "anchor": "men",
+  "text": "TRAPPED SAILORS",
+  "from": "4:trapped",
+  "to": "5",
+  "dx": 0,
+  "dy": -330,
+  "color": "white"
+ },
+ {
+  "type": "label",
+  "anchor": "air",
+  "text": "AIR POCKET",
+  "from": "4:pockets",
+  "to": "5",
+  "dx": 150,
+  "dy": -380,
+  "color": "gold"
+ },
+ {
+  "type": "label",
+  "anchor": "water",
+  "text": "WATER RISING",
+  "from": "5:rising",
+  "to": "6",
+  "dx": 0,
+  "dy": -420,
+  "color": "red"
+ },
+ {
+  "type": "label",
+  "anchor": "rescuers",
+  "text": "RESCUERS ON THE HULL",
+  "from": "6:people",
+  "to": "7",
+  "dx": 0,
+  "dy": -60,
+  "color": "white"
+ },
+ {
+  "type": "pill",
+  "text": "TAP... TAP... TAP...",
+  "from": "6:tapping",
+  "to": "7",
+  "color": "gold",
+  "y": 340,
+  "impact": false
+ },
+ {
+  "type": "spotlight",
+  "anchor": "tapper",
+  "from": "6:tapping",
+  "to": "7"
+ },
+ {
+  "type": "label",
+  "anchor": "decastro",
+  "text": "JULIO DeCASTRO, SHIPYARD WORKER",
+  "from": "7:julio",
+  "to": "8",
+  "dx": 0,
+  "dy": -230,
+  "color": "gold"
+ },
+ {
+  "type": "label",
+  "anchor": "fuel",
+  "text": "FUEL TANK",
+  "from": "8:fuel",
+  "to": "9",
+  "dx": 0,
+  "dy": -380,
+  "color": "red"
+ },
+ {
+  "type": "pill",
+  "text": "FIRE RISK!",
+  "from": "8:fire",
+  "to": "8:so",
+  "color": "red",
+  "y": 340
+ },
+ {
+  "type": "tint",
+  "from": "8:fire",
+  "to": "8:so",
+  "color": "red",
+  "strength": 0.25
+ },
+ {
+  "type": "label",
+  "anchor": "hammer",
+  "text": "AIR HAMMER",
+  "from": "8:air",
+  "to": "9",
+  "dx": -100,
+  "dy": -260,
+  "color": "gold"
+ },
+ {
+  "type": "label",
+  "anchor": "plans",
+  "text": "THE SHIP'S DECK PLANS",
+  "from": "9:deck",
+  "to": "9:exactly",
+  "dx": 0,
+  "dy": -600,
+  "color": "white"
+ },
+ {
+  "type": "label",
+  "anchor": "xmark",
+  "text": "CUT HERE",
+  "from": "9:exactly",
+  "to": "10",
+  "dx": 120,
+  "dy": -200,
+  "color": "red"
+ },
+ {
+  "type": "label",
+  "anchor": "hole",
+  "text": "AIR ESCAPES",
+  "from": "10:air",
+  "to": "11",
+  "dx": 0,
+  "dy": -300,
+  "color": "white"
+ },
+ {
+  "type": "label",
+  "anchor": "water",
+  "text": "WATER RUSHES IN",
+  "from": "10:water",
+  "to": "11",
+  "dx": 0,
+  "dy": -330,
+  "color": "red"
+ },
+ {
+  "type": "pill",
+  "text": "2 DAYS + NIGHTS",
+  "from": "11:2",
+  "to": "11:pulled",
+  "color": "gold",
+  "y": 340,
+  "impact": false
+ },
+ {
+  "type": "counter",
+  "from": "11:pulled",
+  "to": "12",
+  "start": 0,
+  "end": 32,
+  "format": "{:,.0f}",
+  "sub": "MEN PULLED OUT ALIVE",
+  "count_to": "e11"
+ },
+ {
+  "type": "night",
+  "from": "12",
+  "to": "13"
+ },
+ {
+  "type": "card",
+  "lines": [
+   [
+    "429",
+    150,
+    "white"
+   ],
+   [
+    "OF THE CREW WERE LOST",
+    62,
+    "white"
+   ]
+  ],
+  "from": "12:429",
+  "to": "13",
+  "y": 330
+ },
+ {
+  "type": "card",
+  "lines": [
+   [
+    "1943",
+    130,
+    "gold"
+   ],
+   [
+    "TURNED UPRIGHT",
+    64,
+    "white"
+   ]
+  ],
+  "from": "13:upright",
+  "to": "13:sank-0.3",
+  "y": 330
+ },
+ {
+  "type": "card",
+  "lines": [
+   [
+    "1947",
+    130,
+    "gold"
+   ],
+   [
+    "SANK WHILE BEING TOWED",
+    60,
+    "white"
+   ]
+  ],
+  "from": "13:sank",
+  "to": "14",
+  "y": 330
+ },
+ {
+  "type": "question",
+  "lines": [
+   [
+    "WOULD YOU HAVE",
+    100,
+    "white"
+   ],
+   [
+    "CLIMBED ON?",
+    110,
+    "gold"
+   ]
+  ],
+  "from": "14",
+  "bubble": "14:comments",
+  "y": 640
+ }
+]
