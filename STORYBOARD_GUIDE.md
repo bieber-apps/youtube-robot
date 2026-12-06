@@ -1,8 +1,10 @@
-# How to write a storyboard (data channel: "Africa in Numbers")
+# How to write a storyboard (data stories on "Geo Quiz Rush")
 
 Each video = one JSON file in `storyboards/queue/`. The robot builds the oldest one each day
 (file names sort by date, so name them `YYYY-MM-DD-short-slug.json`).
 See `storyboards/example_nigeria.json` for a complete, working example.
+
+**First read `state/topic_tips.md` if it exists** (weekly lessons from the channel's real stats) and follow it.
 
 ## Rules (most important first)
 1. **Every number must be real and checked.** Use a trusted source (World Bank, IMF, UN, Stats SA,
