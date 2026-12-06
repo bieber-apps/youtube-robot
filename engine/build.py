@@ -7,7 +7,7 @@ usage:
 import json, os, sys, glob, shutil, datetime, subprocess
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from draw import ROOT
-import voice, audio, story, quiz
+import voice, audio, story, quiz, geoquiz
 
 CFG = json.load(open(os.path.join(ROOT, "config.json")))
 OUTBOX = os.path.join(ROOT, "outbox"); os.makedirs(OUTBOX, exist_ok=True)
@@ -45,26 +45,27 @@ def build_story():
     return True
 
 def build_quiz():
-    rounds = quiz.pick(os.path.join(ROOT, "state", "quiz_used.json"))
-    vid = f"{stamp()}-quiz-flags"
-    phrases = {"intro": quiz.INTRO_LINE, "outro": quiz.OUTRO_LINE}
-    for k, (_, _, name) in enumerate(rounds): phrases[f"n{k}"] = name + "!"
+    rounds = geoquiz.pick(os.path.join(ROOT, "state", "quiz_used.json"))
+    vid = f"{stamp()}-quiz-geo"
+    phrases = {"intro": geoquiz.INTRO_LINE, "outro": geoquiz.OUTRO_LINE}
+    for k, r in enumerate(rounds): phrases[f"q{k}"] = r["q"]; phrases[f"a{k}"] = r["answer"] + "!"
     clips, durs = {}, {}
     for key, txt in phrases.items():
         mp3 = os.path.join(WORK, f"{vid}-{key}.mp3"); voice.tts(txt, mp3, CFG["voice"])
         clips[key] = audio.load(mp3); durs[key] = len(clips[key]) / audio.SR
-    P = quiz.plan(rounds, durs)
+    P = geoquiz.plan(rounds, durs)
     parts = [(0.15, clips["intro"]), (P["outro"] + .1, clips["outro"])]
-    for k, r in enumerate(P["rounds"]): parts.append((r["reveal"] + .05, clips[f"n{k}"]))
+    for k, r in enumerate(P["rounds"]):
+        parts.append((r["r0"] + .05, clips[f"q{k}"])); parts.append((r["reveal"] + .05, clips[f"a{k}"]))
     wav = os.path.join(WORK, vid + ".wav")
-    audio.mix(parts, quiz.quiz_events(P), P["total"], wav, music_start=P["rounds"][0]["r0"], seed=len(vid) % 3, music_level=.28)
-    quiz.render(P, wav, os.path.join(OUTBOX, vid + ".mp4")); small_copy(os.path.join(OUTBOX, vid + ".mp4"))
-    names = [r["name"] for r in P["rounds"]]
-    hard = names[-1]
-    write_meta(vid, {"channel": "quiz", "title": f"Only 1% can name all 5 flags 🌍 (#5 is {len(hard)} letters)"[:100],
-                     "description": "Guess the flag before the timer runs out! Easy → Impossible.\nComment your score 👇\n\n#quiz #flags #geography #trivia #shorts",
-                     "tags": ["flag quiz", "guess the flag", "geography quiz", "trivia", "quiz"], "answers": names,
-                     "made": datetime.datetime.utcnow().isoformat()})
+    audio.mix(parts, geoquiz.events(P), P["total"], wav, music_start=P["rounds"][0]["r0"], seed=len(vid) % 3, music_level=.24)
+    geoquiz.render(P, wav, os.path.join(OUTBOX, vid + ".mp4")); small_copy(os.path.join(OUTBOX, vid + ".mp4"))
+    kinds = {r["kind"] for r in P["rounds"]}
+    title = "Only 1% get all 5 geography questions right 🌍" if len(kinds) > 2 else "Can you name these 5 countries? 🌍"
+    write_meta(vid, {"channel": "quiz", "title": title[:100],
+                     "description": "Maps, flags, capitals and sizes — Easy to Impossible. 3 seconds each!\nComment your score 👇\n\n#geography #quiz #geographyquiz #trivia #shorts",
+                     "tags": ["geography quiz", "guess the country", "map quiz", "capital cities", "flag quiz", "trivia"],
+                     "answers": [r["answer"] for r in P["rounds"]], "made": datetime.datetime.utcnow().isoformat()})
     return True
 
 if __name__ == "__main__":

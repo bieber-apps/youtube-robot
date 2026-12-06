@@ -11,7 +11,7 @@
   },
   "channels": {
     "data": "Africa in Numbers",
-    "quiz": "3 Second Quiz"
+    "quiz": "Geo Quiz Rush"
   },
   "timezone": "Africa/Johannesburg",
   "schedule": {
@@ -45,7 +45,7 @@
   },
   "handles": {
     "data": "@AfricaInNumbersTV",
-    "quiz": "@Play3SecondQuiz"
+    "quiz": "@GeoQuizRush"
   },
   "google_account": "hirenowdata@gmail.com (both channels; Quiz is a Brand Account)"
 }
