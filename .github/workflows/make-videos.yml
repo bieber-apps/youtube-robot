@@ -1,0 +1,83 @@
+name: Make videos
+
+on:
+  schedule:
+    - cron: "17 0 * * *"      # every day ~02:17 South Africa time
+  workflow_dispatch:
+    inputs:
+      stories:
+        description: "Data stories to build"
+        default: "1"
+      quizzes:
+        description: "Flag quizzes to build"
+        default: "2"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: make-videos
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Install tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg libcairo2-dev pkg-config fontconfig > /dev/null
+          mkdir -p ~/.fonts && cp assets/fonts/* ~/.fonts/ && fc-cache -f > /dev/null
+          pip install -q pycairo numpy
+
+      - name: Get the outbox (videos waiting to be posted)
+        run: |
+          if git ls-remote --exit-code --heads origin outbox > /dev/null; then
+            git clone --quiet --depth 1 --branch outbox "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" ob
+            mkdir -p outbox && cp ob/outbox/* outbox/ 2>/dev/null || true
+          fi
+          mkdir -p outbox
+          # drop videos that are already posted
+          python3 - <<'EOF'
+          import json, os, glob
+          posted = json.load(open("state/posted.json"))
+          for f in glob.glob("outbox/*.json"):
+              vid = os.path.basename(f)[:-5]
+              if vid in posted:
+                  for x in glob.glob(f"outbox/{vid}*"): os.remove(x)
+          print("waiting in outbox:", sorted(os.path.basename(f) for f in glob.glob("outbox/*.json")))
+          EOF
+
+      - name: Build data story
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+        run: python3 engine/build.py story ${{ github.event.inputs.stories || '1' }}
+
+      - name: Build flag quizzes
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+        run: python3 engine/build.py quiz ${{ github.event.inputs.quizzes || '2' }}
+
+      - name: Save progress (main branch)
+        run: |
+          git config user.name "youtube-robot"
+          git config user.email "youtube-robot@users.noreply.github.com"
+          git add state storyboards
+          git commit -m "robot: build $(date -u +%F)" || echo "nothing to commit"
+          git pull --rebase --quiet origin main && git push --quiet origin HEAD:main
+
+      - name: Publish outbox branch
+        run: |
+          rm -rf ob && mkdir ob && cp -r outbox ob/
+          cd ob
+          git init -q -b outbox
+          git config user.name "youtube-robot"
+          git config user.email "youtube-robot@users.noreply.github.com"
+          git add -A && git commit -q -m "outbox $(date -u +%F)"
+          git push -q --force "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" outbox
+          ls -la outbox

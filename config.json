@@ -1,0 +1,4 @@
+{
+  "voice": {"voice_id": "pNInz6obpgDQGcFmaJgB", "model_id": "eleven_multilingual_v2", "stability": 0.5, "similarity": 0.75, "speed": 1.0},
+  "channels": {"data": "Africa in Numbers", "quiz": "3 Second Quiz"}
+}

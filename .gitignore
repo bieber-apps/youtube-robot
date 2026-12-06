@@ -1,0 +1,5 @@
+work/
+outbox/
+ob/
+__pycache__/
+*.pyc
