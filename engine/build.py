@@ -68,8 +68,8 @@ def build_quiz():
     return True
 
 if __name__ == "__main__":
-    if not os.environ.get("ELEVENLABS_API_KEY"):
-        print("ELEVENLABS_API_KEY is not set yet - skipping (add it in GitHub > Settings > Secrets > Actions)"); sys.exit(0)
+    if CFG["voice"].get("provider", "kokoro") == "elevenlabs" and not os.environ.get("ELEVENLABS_API_KEY"):
+        print("ELEVENLABS_API_KEY is not set - skipping"); sys.exit(0)
     kind = sys.argv[1]; n = int(sys.argv[2]) if len(sys.argv) > 2 else 1
     for _ in range(n):
         ok = build_story() if kind == "story" else build_quiz()

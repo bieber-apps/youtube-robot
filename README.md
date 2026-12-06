@@ -16,8 +16,9 @@ Makes and posts Shorts for two channels:
 - **3 Second Quiz:** 2 a day — 17:00 and 00:30
 Posting stays **off** until `posting_enabled` in `config.json` is set to `true`.
 
-## Secrets (GitHub → Settings → Secrets and variables → Actions)
-- `ELEVENLABS_API_KEY` — your ElevenLabs API key.
+## Voice
+Free **Kokoro** voice "Fenrir" (runs on GitHub, costs nothing). To use ElevenLabs instead, set `voice.provider` to
+`"elevenlabs"` in `config.json` and add the secret `ELEVENLABS_API_KEY` (GitHub → Settings → Secrets and variables → Actions).
 
 ## Run by hand
 GitHub → **Actions** → **Make videos** → **Run workflow**.

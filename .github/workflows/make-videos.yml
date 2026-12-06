@@ -33,7 +33,20 @@ jobs:
           sudo apt-get update -qq
           sudo apt-get install -y -qq ffmpeg libcairo2-dev pkg-config fontconfig > /dev/null
           mkdir -p ~/.fonts && cp assets/fonts/* ~/.fonts/ && fc-cache -f > /dev/null
-          pip install -q pycairo numpy
+          pip install -q pycairo numpy kokoro-onnx soundfile num2words
+
+      - name: Cache free voice model
+        uses: actions/cache@v4
+        with:
+          path: models
+          key: kokoro-v1.0
+
+      - name: Download free voice model (first run only)
+        run: |
+          mkdir -p models
+          [ -f models/kokoro-v1.0.onnx ] || curl -sL -o models/kokoro-v1.0.onnx https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx
+          [ -f models/voices-v1.0.bin ] || curl -sL -o models/voices-v1.0.bin https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin
+          ls -la models
 
       - name: Get the outbox (videos waiting to be posted)
         run: |
