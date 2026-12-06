@@ -1,0 +1,30 @@
+{
+  "id": "gotthard-base-tunnel",
+  "kind": "build",
+  "title": "How do you dig a 57 km tunnel under the Alps? 🚄",
+  "description": "The Gotthard Base Tunnel runs 57 km under up to 2,300 m of rock: the longest and deepest railway tunnel on Earth. Here's how it was built.\n\nSources: Swiss Federal Government (admin.ch), Herrenknecht, Global Construction Review.\n\n#engineering #tunnel #switzerland #howitsmade #3danimation #shorts",
+  "tags": ["gotthard base tunnel", "engineering", "tunnel boring machine", "switzerland", "how it's built", "3d animation"],
+  "sources": ["Swiss Government", "Herrenknecht", "Global Construction Review"],
+  "sentences": [
+    "You need to build a railway straight through the Alps, under two thousand three hundred metres of rock.",
+    "Going over the mountains is slow, so you go under them, right at the bottom.",
+    "But that means your tunnel must be fifty seven kilometres long.",
+    "So you bring in four giant boring machines, each almost as long as four football fields.",
+    "Their spinning heads, nine and a half metres wide, grind through solid granite.",
+    "Where the rock is too broken for the machines, you blast your way through instead.",
+    "Deep inside, the rock heats up to forty six degrees.",
+    "Every broken rock rides out on conveyor belts, seventy kilometres of them.",
+    "In total, you dig out twenty eight million tonnes of rock.",
+    "And you don't build one tunnel, you build two, linked every three hundred and twenty five metres, for safety.",
+    "After seventeen years of work, it opens in twenty sixteen.",
+    "It's built for trains at up to two hundred and fifty kilometres an hour.",
+    "The Gotthard Base Tunnel is the longest and deepest railway tunnel on Earth.",
+    "Would you ride through it? Tell me in the comments."
+  ],
+  "display": {"two thousand three hundred metres": "2,300 M", "fifty seven kilometres": "57 KM", "four giant": "4 GIANT",
+              "nine and a half metres": "9.5 M", "forty six degrees": "46°C", "seventy kilometres": "70 KM",
+              "twenty eight million tonnes": "28 MILLION TONNES", "three hundred and twenty five metres": "325 M",
+              "seventeen years": "17 YEARS", "twenty sixteen": "2016", "two hundred and fifty kilometres an hour": "250 KM/H"},
+  "hot": {"2,300": "gold", "57": "gold", "9.5": "gold", "granite": "gold", "blast": "red", "46°c": "red", "70": "gold", "28": "gold",
+          "two,": "gold", "325": "gold", "17": "gold", "2016": "gold", "250": "gold", "earth.": "gold", "comments.": "gold"}
+}

@@ -1,0 +1,99 @@
+name: Make long 3D video
+
+on:
+  schedule:
+    - cron: "23 3 * * *"      # every day ~05:23 South Africa time
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: make-videos          # never runs at the same time as the Shorts builder
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Anything to make?
+        id: q
+        run: |
+          next=$(ls -d long/queue/*/ 2>/dev/null | sort | head -1)
+          echo "next=${next%/}" >> $GITHUB_OUTPUT
+          echo "next story: ${next:-none}"
+
+      - uses: actions/setup-python@v5
+        if: steps.q.outputs.next != ''
+        with:
+          python-version: "3.13"
+
+      - name: Install tools
+        if: steps.q.outputs.next != ''
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg libcairo2-dev pkg-config fontconfig libegl1 libgl1 libgl1-mesa-dri libglx-mesa0 libxi6 libxxf86vm1 libxfixes3 libxrender1 libsm6 libxkbcommon0 > /dev/null
+          mkdir -p ~/.fonts && cp assets/fonts/* ~/.fonts/ && fc-cache -f > /dev/null
+          pip install -q bpy==5.3.0 pycairo numpy kokoro-onnx soundfile num2words pocketsphinx pillow
+
+      - name: Cache free voice model
+        if: steps.q.outputs.next != ''
+        uses: actions/cache@v4
+        with:
+          path: models
+          key: kokoro-v1.0
+
+      - name: Download free voice model (first run only)
+        if: steps.q.outputs.next != ''
+        run: |
+          mkdir -p models
+          [ -f models/kokoro-v1.0.onnx ] || curl -sL -o models/kokoro-v1.0.onnx https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx
+          [ -f models/voices-v1.0.bin ] || curl -sL -o models/voices-v1.0.bin https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin
+
+      - name: Get the outbox
+        if: steps.q.outputs.next != ''
+        run: |
+          if git ls-remote --exit-code --heads origin outbox > /dev/null; then
+            git clone --quiet --depth 1 --branch outbox "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" ob
+            mkdir -p outbox && cp ob/outbox/* outbox/ 2>/dev/null || true
+          fi
+          mkdir -p outbox
+          python3 - <<'PY'
+          import json, os, glob
+          posted = json.load(open("state/posted.json"))
+          for f in glob.glob("outbox/*.json"):
+              vid = os.path.basename(f)[:-5]
+              if vid in posted:
+                  for x in glob.glob(f"outbox/{vid}*"): os.remove(x)
+          PY
+
+      - name: Render the 3D video
+        if: steps.q.outputs.next != ''
+        run: python3 long/make_long.py "${{ steps.q.outputs.next }}" --workers 3 --out outbox
+
+      - name: Mark story as done (main branch)
+        if: steps.q.outputs.next != ''
+        run: |
+          git config user.name "youtube-robot"
+          git config user.email "youtube-robot@users.noreply.github.com"
+          mkdir -p long/done
+          git mv "${{ steps.q.outputs.next }}" long/done/
+          git commit -q -m "robot: made $(basename ${{ steps.q.outputs.next }})"
+          git pull --rebase --quiet origin main && git push --quiet origin HEAD:main
+
+      - name: Publish outbox branch
+        if: steps.q.outputs.next != ''
+        run: |
+          rm -rf ob && mkdir ob && cp -r outbox ob/
+          cd ob
+          git init -q -b outbox
+          git config user.name "youtube-robot"
+          git config user.email "youtube-robot@users.noreply.github.com"
+          git add -A && git commit -q -m "outbox $(date -u +%F)"
+          git push -q --force "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" outbox
+          ls -la outbox

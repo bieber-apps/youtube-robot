@@ -4,3 +4,12 @@ ob/
 __pycache__/
 *.pyc
 models/
+long/tex/
+long/queue/*/*
+!long/queue/*/story.json
+!long/queue/*/scene.py
+!long/queue/*/overlays.json
+long/done/*/*
+!long/done/*/story.json
+!long/done/*/scene.py
+!long/done/*/overlays.json
