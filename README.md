@@ -8,8 +8,13 @@ Makes and posts Shorts for two channels:
 | When (SA time) | What | Where |
 |---|---|---|
 | Daily ~02:17 | Build 1 data story + 2 flag quizzes → `outbox` branch | GitHub Actions (`.github/workflows/make-videos.yml`) |
-| Daily ~12:37 and ~20:23 | Post waiting videos to YouTube | Claude scheduled task, using Claude in Chrome (see `POSTING_GUIDE.md`) |
+| Daily ~11:43 | Upload the day's videos and **schedule** them in YouTube Studio for the best times (see `config.json → schedule`) | Claude scheduled task, using Claude in Chrome (see `POSTING_GUIDE.md`) |
 | Weekly (Sunday evening) | Research + write 7 new data storyboards | Claude scheduled task (see `STORYBOARD_GUIDE.md`) |
+
+## Posting times (South Africa time)
+- **Africa in Numbers:** 1 a day — Mon–Fri 17:30, Sat–Sun 13:00
+- **3 Second Quiz:** 2 a day — 17:00 and 00:30
+Posting stays **off** until `posting_enabled` in `config.json` is set to `true`.
 
 ## Secrets (GitHub → Settings → Secrets and variables → Actions)
 - `ELEVENLABS_API_KEY` — your ElevenLabs API key.
