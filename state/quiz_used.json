@@ -1,6 +1,7 @@
 {
  "map:MEDIUM": [
-  "gr"
+  "gr",
+  "mx"
  ],
  "cap:HARD": [
   "co"
@@ -12,18 +13,31 @@
   "sr"
  ],
  "map:EASY": [
-  "jp"
+  "jp",
+  "au"
  ],
  "cap:MEDIUM": [
-  "tr"
+  "tr",
+  "kr"
  ],
  "map:HARD": [
-  "pl"
+  "pl",
+  "ml"
  ],
  "cap:EXPERT": [
-  "ao"
+  "ao",
+  "kg",
+  "kz"
  ],
  "map:IMPOSSIBLE": [
-  "tm"
+  "tm",
+  "by",
+  "kg"
+ ],
+ "cap:EASY": [
+  "gb"
+ ],
+ "flag:HARD": [
+  "rw"
  ]
 }
