@@ -1,0 +1,30 @@
+{
+  "id": "sagrada-familia",
+  "kind": "build",
+  "title": "How do you build the tallest church on Earth out of stone? ⛪",
+  "description": "In 2026 the Sagrada Família's central tower was finally crowned, reaching 172.5 m, 144 years after the first stone. Here's how Gaudí's design works and how it's built.\n\nSources: Catalan News, Euronews, Sacyr, National Geographic, The Irish Times.\n\n#engineering #sagradafamilia #gaudi #barcelona #architecture #shorts",
+  "tags": ["sagrada familia", "gaudi", "tallest church", "barcelona", "how it's built", "3d animation"],
+  "sources": ["Catalan News", "Euronews", "Sacyr", "National Geographic"],
+  "sentences": [
+    "In eighteen eighty two, Barcelona starts building a church that will take over a hundred and forty years.",
+    "A year later, a young architect named Antoni Gaudí takes over, and dreams much bigger.",
+    "He plans eighteen towers, with the tallest one, for Jesus, right in the middle.",
+    "To shape his arches, Gaudí lets gravity do the maths.",
+    "He hangs strings with small weights, and each one sags into a perfect curve.",
+    "Flip that shape upside down, and you get an arch that holds itself up.",
+    "Gaudí dies in nineteen twenty six, but the builders never stop.",
+    "Today, the towers are made of stone panels with steel cables running right through them.",
+    "Pieces are made off site, and giant cranes lift them into place.",
+    "Over four and a half million visitors a year pay for it with their tickets.",
+    "In twenty twenty six, a cross seventeen metres tall crowns the central tower.",
+    "That makes it one hundred and seventy two and a half metres tall, the tallest church on Earth.",
+    "But Gaudí kept it just below the top of Montjuic hill, on purpose.",
+    "Would you climb it? Tell me in the comments."
+  ],
+  "display": {"eighteen eighty two": "1882", "a hundred and forty years": "140 YEARS", "eighteen towers": "18 TOWERS",
+              "nineteen twenty six": "1926", "four and a half million": "4.5 MILLION", "twenty twenty six": "2026",
+              "seventeen metres": "17 M", "one hundred and seventy two and a half metres": "172.5 M"},
+  "hot": {"1882": "gold", "140": "gold", "gaudí": "gold", "18": "gold", "jesus,": "gold", "gravity": "gold", "upside": "red",
+          "1926": "red", "steel": "gold", "cranes": "gold", "4.5": "gold", "2026": "gold", "17": "gold", "172.5": "gold",
+          "earth.": "gold", "montjuic": "gold", "purpose.": "red", "comments.": "gold"}
+}
