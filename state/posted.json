@@ -1,20 +1,23 @@
 {
- "20261206-140000-long-great-escape": {
-  "channel": "long",
-  "url": "https://youtube.com/shorts/Uoa87XK5UjI",
-  "slot": "2026-12-06 18:30",
-  "uploaded": "2026-12-06T14:50:00+02:00"
- },
- "20261206-000000-data-nigeria-lost-400-billion": {
-  "channel": "data",
-  "url": "https://youtube.com/shorts/p2wd9Uugw-4",
-  "slot": "2026-12-06 17:30",
-  "uploaded": "2026-12-06T14:55:00+02:00"
- },
- "20261206-123453-quiz-geo": {
-  "channel": "quiz",
-  "url": "https://youtube.com/shorts/Z1luf1PNrpk",
-  "slot": "2026-12-06 20:30",
-  "uploaded": "2026-12-06T15:00:00+02:00"
- }
+  "20261206-140000-long-great-escape": {
+    "channel": "long",
+    "url": "https://youtube.com/shorts/Uoa87XK5UjI",
+    "slot": "2026-12-06 18:30",
+    "uploaded": "2026-12-06T14:50:00+02:00"
+  },
+  "20261206-000000-data-nigeria-lost-400-billion": {
+    "channel": "data",
+    "url": "https://youtube.com/shorts/p2wd9Uugw-4",
+    "slot": "2026-12-06 17:30",
+    "uploaded": "2026-12-06T14:55:00+02:00"
+  },
+  "20261206-123453-quiz-geo": {
+    "channel": "quiz",
+    "url": "https://youtube.com/shorts/Z1luf1PNrpk",
+    "slot": "2026-12-06 20:30",
+    "uploaded": "2026-12-06T15:00:00+02:00"
+  },
+  "20261207-014544-quiz-geo": {
+    "skipped": "Q1 Australia map broken - only Tasmania shows, mainland missing"
+  }
 }
