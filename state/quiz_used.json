@@ -4,17 +4,22 @@
   "mx"
  ],
  "cap:HARD": [
-  "co"
+  "co",
+  "ch"
  ],
  "map:EXPERT": [
-  "mw"
+  "mw",
+  "tz"
  ],
  "cap:IMPOSSIBLE": [
-  "sr"
+  "sr",
+  "er",
+  "bi"
  ],
  "map:EASY": [
   "jp",
-  "au"
+  "au",
+  "cl"
  ],
  "cap:MEDIUM": [
   "tr",
@@ -35,9 +40,16 @@
   "kg"
  ],
  "cap:EASY": [
-  "gb"
+  "gb",
+  "jp"
  ],
  "flag:HARD": [
   "rw"
+ ],
+ "flag:MEDIUM": [
+  "gr"
+ ],
+ "flag:EXPERT": [
+  "mw"
  ]
 }
