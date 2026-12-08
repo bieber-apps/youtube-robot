@@ -1,0 +1,31 @@
+{
+  "id": "great-escape-tunnel",
+  "kind": "history",
+  "title": "76 prisoners escaped through a tunnel called Harry. Here's how 🕳️",
+  "description": "In March 1944, 76 Allied airmen crawled out of Stalag Luft III through 'Harry', a tunnel dug 9 m deep under the camp. Only three reached freedom.\n\nSources: Imperial War Museums, Royal Air Force, UK Government (gov.uk), PBS NOVA, History.com, Australian Dept of Veterans' Affairs.\n\n#history #ww2 #greatescape #3danimation #shorts",
+  "tags": ["great escape", "stalag luft iii", "ww2 history", "tunnel harry", "prison escape", "3d animation"],
+  "sources": ["Imperial War Museums", "Royal Air Force", "PBS NOVA", "History.com"],
+  "sentences": [
+    "In nineteen forty four, seventy six prisoners crawled out of a Nazi prison camp through a secret tunnel.",
+    "The camp sat on soft yellow sand, so the guards thought tunnels would simply collapse.",
+    "So the prisoners dug three tunnels at once, named Tom, Dick and Harry.",
+    "Harry's entrance was hidden under a heavy stove in Hut one hundred and four.",
+    "From there, a shaft dropped nine metres straight down, below the guards' hidden microphones.",
+    "To stop the sand caving in, they lined it with four thousand wooden bed boards.",
+    "A homemade pump pushed air down, and a tiny railway pulled diggers along.",
+    "But how do you hide more than a hundred tonnes of bright yellow sand?",
+    "Men carried it out in socks under their clothes, and scattered it over the camp gardens.",
+    "More than six hundred prisoners worked on the plan.",
+    "After over a hundred metres, Harry broke the surface, but just short of the forest.",
+    "On the night of the twenty fourth of March, the escape began.",
+    "Seventy six men got out before a guard spotted them, and only three reached freedom.",
+    "Would you have crawled into Harry? Tell me in the comments."
+  ],
+  "display": {"nineteen forty four": "1944", "seventy six": "76", "three tunnels": "3 TUNNELS", "one hundred and four": "104",
+              "nine metres": "9 M", "four thousand": "4,000", "more than a hundred tonnes": "100+ TONNES",
+              "more than six hundred": "600+", "over a hundred metres": "100+ M", "twenty fourth of march": "24 MARCH",
+              "only three": "ONLY 3"},
+  "hot": {"1944,": "gold", "76": "gold", "sand": "gold", "3": "gold", "harry.": "gold", "stove": "gold", "104.": "gold", "9": "gold",
+          "microphones.": "red", "4,000": "gold", "pump": "gold", "railway": "gold", "100+": "gold", "socks": "gold", "gardens.": "gold",
+          "600+": "gold", "forest.": "red", "24": "gold", "spotted": "red", "only": "gold", "comments.": "gold"}
+}
