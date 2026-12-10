@@ -48,7 +48,7 @@
       "why": "History Cutaway: evening on weekdays, afternoon on weekends"
     }
   },
-  "posting_enabled": true,
+  "posting_enabled": false,
   "channel_ids": {
     "data": "UCP0L36vCW9XmZLNCmIfPKMA",
     "quiz": "UCP0L36vCW9XmZLNCmIfPKMA",
