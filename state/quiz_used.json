@@ -6,12 +6,14 @@
  "cap:HARD": [
   "co",
   "ch",
-  "na"
+  "na",
+  "hu"
  ],
  "map:EXPERT": [
   "mw",
   "tz",
-  "ye"
+  "ye",
+  "mn"
  ],
  "cap:IMPOSSIBLE": [
   "sr",
@@ -32,29 +34,35 @@
  "map:HARD": [
   "pl",
   "ml",
-  "zw"
+  "zw",
+  "pe"
  ],
  "cap:EXPERT": [
   "ao",
   "kg",
-  "kz"
+  "kz",
+  "bf"
  ],
  "map:IMPOSSIBLE": [
   "tm",
   "by",
-  "kg"
+  "kg",
+  "gw"
  ],
  "cap:EASY": [
   "gb",
   "jp",
-  "cn"
+  "cn",
+  "de"
  ],
  "flag:HARD": [
   "rw"
  ],
  "flag:MEDIUM": [
   "gr",
-  "ar"
+  "ar",
+  "kr",
+  "no"
  ],
  "flag:EXPERT": [
   "mw",
@@ -62,5 +70,8 @@
  ],
  "flag:EASY": [
   "za"
+ ],
+ "flag:IMPOSSIBLE": [
+  "sc"
  ]
 }
